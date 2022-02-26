@@ -17,9 +17,9 @@ The first concept introduced is `boilerplate-package`, which is an `npm package`
 
 ```sh
 boilerplate-package
-  ├── boilerplate/ 					# real boilerplate
+  ├── boilerplate/ 		# real boilerplate
   ├── vrn-boilerplate.json	# the boilerplate description and configuration file
-  └── index.js							# install script
+  └── index.js			# install script
 ```
 
 A `boilerplate-package` is responsible for managing its own `boilerplate` separately, and can provide it with some unique and custom installation options and procedures (via hooks)
